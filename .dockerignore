@@ -1,0 +1,12 @@
+# Rien de tout cela n'est nécessaire pour exécuter l'application
+venv/
+.git/
+.gitignore
+__pycache__/
+*.pyc
+.pytest_cache/
+tests/
+rapports/
+Jenkinsfile
+Dockerfile
+.dockerignore

@@ -1,0 +1,8 @@
+# Environnement virtuel Python
+venv/
+# Cache Python
+__pycache__/
+*.pyc
+.pytest_cache/
+# Rapports de tests générés par Jenkins
+rapports/
